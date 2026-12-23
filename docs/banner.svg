@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbeef2"/>
+      <stop offset="1" stop-color="#f6e6d8"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cf5579"/>
+      <stop offset="1" stop-color="#9c3350"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect x="70" y="92" width="176" height="176" rx="40" fill="url(#ic)"/>
+  <g fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" transform="translate(70 92) scale(.344)">
+    <rect x="104" y="206" width="304" height="72" rx="20"/>
+    <path d="M128 278v112a22 22 0 0 0 22 22h212a22 22 0 0 0 22-22V278M256 206v206"/>
+    <path d="M256 206c-28-66-104-74-104-32s66 32 104 32zm0 0c28-66 104-74 104-32s-66 32-104 32z"/>
+  </g>
+  <text x="282" y="172" font-size="72" font-weight="800" fill="#2a1f23">Giftly</text>
+  <text x="284" y="222" font-size="28" fill="#6e5f64">Birthdays, Eids and gift ideas, in one place</text>
+  <text x="284" y="262" font-size="22" fill="#9a7f88">Gregorian and Hijri · English, Français, العربية · offline</text>
+  <g transform="translate(800 70)">
+    <rect width="330" height="220" rx="22" fill="#fff" stroke="#ead9de"/>
+    <text x="22" y="40" font-size="15" font-weight="700" fill="#9a7f88" letter-spacing="1.5">COMING UP</text>
+    <g transform="translate(22 60)">
+      <rect width="286" height="64" rx="14" fill="#fdf6f8" stroke="#f0dde3"/>
+      <text x="16" y="28" font-size="22" font-weight="800" fill="#2a1f23">27</text>
+      <text x="16" y="48" font-size="12" fill="#9a7f88">Sun</text>
+      <text x="60" y="28" font-size="16" font-weight="700" fill="#2a1f23">Sarah's birthday</text>
+      <text x="60" y="48" font-size="13" fill="#6e5f64">in 4 days · turns 34</text>
+      <rect x="196" y="38" width="80" height="20" rx="10" fill="#dcf0e5"/>
+      <text x="236" y="52" font-size="11" font-weight="700" fill="#2c7a55" text-anchor="middle">Gift ready</text>
+    </g>
+    <g transform="translate(22 136)">
+      <rect width="286" height="64" rx="14" fill="#fff" stroke="#f0dde3"/>
+      <text x="16" y="28" font-size="22" font-weight="800" fill="#2a1f23">9</text>
+      <text x="16" y="48" font-size="12" fill="#9a7f88">Tue</text>
+      <text x="60" y="28" font-size="16" font-weight="700" fill="#2a1f23">Eid al-Fitr</text>
+      <text x="60" y="48" font-size="13" fill="#6e5f64">1 Shawwal 1448 AH</text>
+      <rect x="196" y="38" width="80" height="20" rx="10" fill="#fbefd5"/>
+      <text x="236" y="52" font-size="11" font-weight="700" fill="#a8700a" text-anchor="middle">No gift yet</text>
+    </g>
+  </g>
+</svg>
