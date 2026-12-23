@@ -1,0 +1,11 @@
+{
+  "name": "giftly",
+  "version": "1.0.0",
+  "description": "Birthdays, Eids and every occasion in one place, with gift ideas, a budget and a history so you never give the same thing twice. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
