@@ -40,7 +40,7 @@ test('plural forms follow each language', () => {
   assert.equal(I.t('ar', 'inDays', { n: 5 }), 'بعد 5 أيام');
   assert.equal(I.t('ar', 'inDays', { n: 12 }), 'بعد 12 يومًا');
   assert.equal(I.t('ar', 'ideasN', { n: 1 }), 'فكرة واحدة');
-  assert.equal(I.t('ar', 'turnsN', { n: 100 }), 'يبلغ 100 سنة');
+  assert.equal(I.t('ar', 'turnsN', { n: 100 }), 'العمر 100 سنة');
 });
 
 test('missing keys fall back to English, then to the key itself', () => {
