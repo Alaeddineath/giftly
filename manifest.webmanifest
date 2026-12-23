@@ -1,0 +1,14 @@
+{
+  "name": "Giftly: birthdays, Eids and gift ideas",
+  "short_name": "Giftly",
+  "description": "Every birthday, anniversary and Eid in one place, with your gift ideas, a budget and a history so you never give the same thing twice. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f4f1",
+  "theme_color": "#b4405f",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
